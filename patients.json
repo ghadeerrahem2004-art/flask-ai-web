@@ -1,0 +1,1541 @@
+[
+  {
+    "name": "محمد",
+    "age": "22",
+    "gender": "ذكر",
+    "date": "2026-02-27 16:31",
+    "symptoms": [
+      "غثيان",
+      "فقدان حاسة الشم",
+      "قيء متكرر",
+      "كدمات"
+    ],
+    "diagnosis": [
+      {
+        "name": "القيء المستمر",
+        "probability": 43.2,
+        "matched_symptoms_count": 2,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "قيء متكرر",
+          "غثيان"
+        ],
+        "jaccard_similarity": 28.6,
+        "cosine_similarity": 44.7,
+        "weighted_score": 53.5,
+        "confidence": 44.0,
+        "recommendation": "ينصح بزيارة الطبيب 🟠"
+      },
+      {
+        "name": "التهاب معدة",
+        "probability": 22.2,
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "غثيان"
+        ],
+        "jaccard_similarity": 12.5,
+        "cosine_similarity": 22.4,
+        "weighted_score": 30.2,
+        "confidence": 22.0,
+        "recommendation": "راقب الحالة والتزم الراحة"
+      },
+      {
+        "name": "تسمم غذائي",
+        "probability": 22.2,
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "غثيان"
+        ],
+        "jaccard_similarity": 12.5,
+        "cosine_similarity": 22.4,
+        "weighted_score": 30.2,
+        "confidence": 22.0,
+        "recommendation": "راقب الحالة والتزم الراحة"
+      },
+      {
+        "name": "الصداع النصفي",
+        "probability": 22.2,
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "غثيان"
+        ],
+        "jaccard_similarity": 12.5,
+        "cosine_similarity": 22.4,
+        "weighted_score": 30.2,
+        "confidence": 22.0,
+        "recommendation": "راقب الحالة والتزم الراحة"
+      },
+      {
+        "name": "الإسهال المزمن",
+        "probability": 22.2,
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "غثيان"
+        ],
+        "jaccard_similarity": 12.5,
+        "cosine_similarity": 22.4,
+        "weighted_score": 30.2,
+        "confidence": 22.0,
+        "recommendation": "راقب الحالة والتزم الراحة"
+      },
+      {
+        "name": "التهاب الكبد",
+        "probability": 22.2,
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "غثيان"
+        ],
+        "jaccard_similarity": 12.5,
+        "cosine_similarity": 22.4,
+        "weighted_score": 30.2,
+        "confidence": 22.0,
+        "recommendation": "راقب الحالة والتزم الراحة"
+      },
+      {
+        "name": "النوبات القلبية",
+        "probability": 22.2,
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "غثيان"
+        ],
+        "jaccard_similarity": 12.5,
+        "cosine_similarity": 22.4,
+        "weighted_score": 30.2,
+        "confidence": 22.0,
+        "recommendation": "راقب الحالة والتزم الراحة"
+      },
+      {
+        "name": "نزلة شديدة (COVID-19)",
+        "probability": 20.1,
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "فقدان حاسة الشم"
+        ],
+        "jaccard_similarity": 12.5,
+        "cosine_similarity": 22.4,
+        "weighted_score": 23.3,
+        "confidence": 22.0,
+        "recommendation": "راقب الحالة والتزم الراحة"
+      },
+      {
+        "name": "التواء أو إصابة بسيطة",
+        "probability": 20.1,
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "كدمات"
+        ],
+        "jaccard_similarity": 12.5,
+        "cosine_similarity": 22.4,
+        "weighted_score": 23.3,
+        "confidence": 22.0,
+        "recommendation": "راقب الحالة والتزم الراحة"
+      },
+      {
+        "name": "نزلة برد",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "انفلونزا",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "حساسية",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "التهاب الحلق",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 4,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "التهاب الأذن",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "التهاب الجيوب الأنفية",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "ارتفاع ضغط الدم",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "السكري (ارتفاع السكر الحاد)",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "الأنيميا (فقر الدم)",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "التهاب المثانة",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "الإجهاد أو الإرهاق المزمن",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "التهاب الجلد",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "التهاب المفاصل",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "الربو",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "التهاب الرئة",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "الجلطة الدماغية",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "عدوى المسالك البولية",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "فقر الحديد",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "الحصبة",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "الجدري",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "نزيف الأنف",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "الإكزيما",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "التهاب اللثة",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "أمراض القلب المزمنة",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      }
+    ],
+    "diagnosis_summary": "القيء المستمر"
+  },
+  {
+    "name": "غدير رحيم",
+    "age": "21",
+    "gender": "أنثى",
+    "date": "2026-02-27 16:41",
+    "symptoms": [
+      "إرهاق",
+      "خفقان"
+    ],
+    "diagnosis": [
+      {
+        "name": "أمراض القلب المزمنة",
+        "probability": 68.6,
+        "matched_symptoms_count": 2,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "إرهاق",
+          "خفقان"
+        ],
+        "jaccard_similarity": 40.0,
+        "cosine_similarity": 63.2,
+        "weighted_score": 100.0,
+        "confidence": 64.0,
+        "recommendation": "استشر طبيباً في أقرب وقت 🔴"
+      },
+      {
+        "name": "انفلونزا",
+        "probability": 33.5,
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "إرهاق"
+        ],
+        "jaccard_similarity": 16.7,
+        "cosine_similarity": 31.6,
+        "weighted_score": 50.0,
+        "confidence": 32.0,
+        "recommendation": "راقب الحالة والتزم الراحة"
+      },
+      {
+        "name": "نزلة شديدة (COVID-19)",
+        "probability": 33.5,
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "إرهاق"
+        ],
+        "jaccard_similarity": 16.7,
+        "cosine_similarity": 31.6,
+        "weighted_score": 50.0,
+        "confidence": 32.0,
+        "recommendation": "راقب الحالة والتزم الراحة"
+      },
+      {
+        "name": "ارتفاع ضغط الدم",
+        "probability": 33.5,
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "إرهاق"
+        ],
+        "jaccard_similarity": 16.7,
+        "cosine_similarity": 31.6,
+        "weighted_score": 50.0,
+        "confidence": 32.0,
+        "recommendation": "راقب الحالة والتزم الراحة"
+      },
+      {
+        "name": "الربو",
+        "probability": 33.5,
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "إرهاق"
+        ],
+        "jaccard_similarity": 16.7,
+        "cosine_similarity": 31.6,
+        "weighted_score": 50.0,
+        "confidence": 32.0,
+        "recommendation": "راقب الحالة والتزم الراحة"
+      },
+      {
+        "name": "التهاب الرئة",
+        "probability": 33.5,
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "إرهاق"
+        ],
+        "jaccard_similarity": 16.7,
+        "cosine_similarity": 31.6,
+        "weighted_score": 50.0,
+        "confidence": 32.0,
+        "recommendation": "راقب الحالة والتزم الراحة"
+      },
+      {
+        "name": "الجدري",
+        "probability": 33.5,
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "إرهاق"
+        ],
+        "jaccard_similarity": 16.7,
+        "cosine_similarity": 31.6,
+        "weighted_score": 50.0,
+        "confidence": 32.0,
+        "recommendation": "راقب الحالة والتزم الراحة"
+      },
+      {
+        "name": "نزلة برد",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "التهاب معدة",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "حساسية",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "تسمم غذائي",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "التهاب الحلق",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 4,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "التهاب الأذن",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "التهاب الجيوب الأنفية",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "الصداع النصفي",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "السكري (ارتفاع السكر الحاد)",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "الأنيميا (فقر الدم)",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "التهاب المثانة",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "الإجهاد أو الإرهاق المزمن",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "التواء أو إصابة بسيطة",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "التهاب الجلد",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "التهاب المفاصل",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "الإسهال المزمن",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "القيء المستمر",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "التهاب الكبد",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "الجلطة الدماغية",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "النوبات القلبية",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "عدوى المسالك البولية",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "فقر الحديد",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "الحصبة",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "نزيف الأنف",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "الإكزيما",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      },
+      {
+        "name": "التهاب اللثة",
+        "probability": 0.0,
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": [],
+        "jaccard_similarity": 0.0,
+        "cosine_similarity": 0.0,
+        "weighted_score": 0.0,
+        "confidence": 0.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢"
+      }
+    ],
+    "diagnosis_summary": "أمراض القلب المزمنة"
+  },
+  {
+    "name": "كرار حسين",
+    "age": "13",
+    "gender": "ذكر",
+    "date": "2026-02-28 10:21",
+    "symptoms": [
+      "ضعف تركيز",
+      "ضيق نفس",
+      "فقدان وزن",
+      "قيء"
+    ],
+    "diagnosis": [],
+    "diagnosis_summary": "غير محدد"
+  },
+  {
+    "name": "كرار حسين",
+    "age": "13",
+    "gender": "ذكر",
+    "date": "2026-02-28 10:22",
+    "symptoms": [
+      "صداع نصفي",
+      "ضعف",
+      "قيء"
+    ],
+    "diagnosis": [],
+    "diagnosis_summary": "غير محدد"
+  },
+  {
+    "name": "كرار حسين",
+    "age": "13",
+    "gender": "ذكر",
+    "date": "2026-02-28 10:22",
+    "symptoms": [
+      "صداع نصفي",
+      "ضعف"
+    ],
+    "diagnosis": [],
+    "diagnosis_summary": "غير محدد"
+  },
+  {
+    "name": "كرار حسين",
+    "age": "13",
+    "gender": "ذكر",
+    "date": "2026-02-28 10:22",
+    "symptoms": [
+      "سعال"
+    ],
+    "diagnosis": [],
+    "diagnosis_summary": "غير محدد"
+  },
+  {
+    "name": "كرار حسين",
+    "age": "13",
+    "gender": "ذكر",
+    "date": "2026-02-28 10:23",
+    "symptoms": [
+      "إرهاق"
+    ],
+    "diagnosis": [],
+    "diagnosis_summary": "غير محدد"
+  },
+  {
+    "name": "كرار حسين",
+    "age": "13",
+    "gender": "ذكر",
+    "date": "2026-02-28 10:23",
+    "symptoms": [
+      "إرهاق",
+      "خفقان"
+    ],
+    "diagnosis": [],
+    "diagnosis_summary": "غير محدد"
+  },
+  {
+    "name": "كرار حسين",
+    "age": "13",
+    "gender": "ذكر",
+    "date": "2026-02-28 10:23",
+    "symptoms": [
+      "إرهاق",
+      "خفقان",
+      "خفقان قلب",
+      "دوار"
+    ],
+    "diagnosis": [],
+    "diagnosis_summary": "غير محدد"
+  },
+  {
+    "name": "ايوب",
+    "age": "33",
+    "gender": "ذكر",
+    "date": "2026-02-28 10:33",
+    "symptoms": [
+      "إرهاق",
+      "خفقان قلب"
+    ],
+    "diagnosis": [
+      {
+        "name": "ارتفاع ضغط الدم",
+        "probability": 24.0,
+        "recommendation": "استشر طبيباً للتأكد 🟡",
+        "matched_symptoms_count": 2,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "إرهاق",
+          "خفقان قلب"
+        ]
+      },
+      {
+        "name": "أمراض القلب المزمنة",
+        "probability": 19.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "إرهاق"
+        ]
+      },
+      {
+        "name": "الأنيميا (فقر الدم)",
+        "probability": 8.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "خفقان قلب"
+        ]
+      },
+      {
+        "name": "انفلونزا",
+        "probability": 7.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "إرهاق"
+        ]
+      },
+      {
+        "name": "التهاب الرئة",
+        "probability": 6.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "إرهاق"
+        ]
+      },
+      {
+        "name": "الجدري",
+        "probability": 6.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "إرهاق"
+        ]
+      },
+      {
+        "name": "التهاب اللثة",
+        "probability": 5.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "نزلة شديدة (COVID-19)",
+        "probability": 5.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "إرهاق"
+        ]
+      },
+      {
+        "name": "الربو",
+        "probability": 3.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "إرهاق"
+        ]
+      },
+      {
+        "name": "التهاب المثانة",
+        "probability": 2.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "الحصبة",
+        "probability": 2.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "السكري (ارتفاع السكر الحاد)",
+        "probability": 2.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "الإسهال المزمن",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "الإكزيما",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "التهاب الجلد",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "التهاب الجيوب الأنفية",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "التهاب الحلق",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 4,
+        "matched_symptoms": []
+      },
+      {
+        "name": "التهاب المفاصل",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "التهاب معدة",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "التواء أو إصابة بسيطة",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "الجلطة الدماغية",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "فقر الحديد",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "خفقان قلب"
+        ]
+      },
+      {
+        "name": "نزلة برد",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      }
+    ],
+    "diagnosis_summary": "ارتفاع ضغط الدم"
+  },
+  {
+    "name": "ايوب",
+    "age": "33",
+    "gender": "ذكر",
+    "date": "2026-02-28 10:38",
+    "symptoms": [
+      "انتفاخ",
+      "تعب",
+      "تقلصات بطن"
+    ],
+    "diagnosis": [
+      {
+        "name": "التهاب معدة",
+        "probability": 22.0,
+        "recommendation": "استشر طبيباً للتأكد 🟡",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "انتفاخ"
+        ]
+      },
+      {
+        "name": "تسمم غذائي",
+        "probability": 14.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "تقلصات بطن"
+        ]
+      },
+      {
+        "name": "الإسهال المزمن",
+        "probability": 9.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "تعب"
+        ]
+      },
+      {
+        "name": "التهاب الكبد",
+        "probability": 8.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "تعب"
+        ]
+      },
+      {
+        "name": "التهاب المفاصل",
+        "probability": 8.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "تعب"
+        ]
+      },
+      {
+        "name": "السكري (ارتفاع السكر الحاد)",
+        "probability": 8.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "تعب"
+        ]
+      },
+      {
+        "name": "الأنيميا (فقر الدم)",
+        "probability": 7.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "تعب"
+        ]
+      },
+      {
+        "name": "الإجهاد أو الإرهاق المزمن",
+        "probability": 3.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "تعب"
+        ]
+      },
+      {
+        "name": "الجلطة الدماغية",
+        "probability": 3.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "القيء المستمر",
+        "probability": 3.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "تعب"
+        ]
+      },
+      {
+        "name": "التهاب الحلق",
+        "probability": 2.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 4,
+        "matched_symptoms": []
+      },
+      {
+        "name": "التهاب اللثة",
+        "probability": 2.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "التهاب المثانة",
+        "probability": 2.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "فقر الحديد",
+        "probability": 2.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "تعب"
+        ]
+      },
+      {
+        "name": "أمراض القلب المزمنة",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "الإكزيما",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "التهاب الجيوب الأنفية",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "التهاب الرئة",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "عدوى المسالك البولية",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "نزلة شديدة (COVID-19)",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "نزيف الأنف",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      }
+    ],
+    "diagnosis_summary": "التهاب معدة"
+  },
+  {
+    "name": "كاظم",
+    "age": "33",
+    "gender": "ذكر",
+    "date": "2026-03-02 20:18",
+    "symptoms": [
+      "ضعف",
+      "عطس",
+      "غثيان",
+      "فقدان وزن"
+    ],
+    "diagnosis": [
+      {
+        "name": "نزلة برد",
+        "probability": 15.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "عطس"
+        ]
+      },
+      {
+        "name": "نزيف الأنف",
+        "probability": 13.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "ضعف"
+        ]
+      },
+      {
+        "name": "حساسية",
+        "probability": 12.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "عطس"
+        ]
+      },
+      {
+        "name": "الإسهال المزمن",
+        "probability": 11.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 2,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "فقدان وزن",
+          "غثيان"
+        ]
+      },
+      {
+        "name": "الإجهاد أو الإرهاق المزمن",
+        "probability": 10.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "الجلطة الدماغية",
+        "probability": 9.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "التهاب معدة",
+        "probability": 6.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "غثيان"
+        ]
+      },
+      {
+        "name": "الصداع النصفي",
+        "probability": 5.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "غثيان"
+        ]
+      },
+      {
+        "name": "التهاب الكبد",
+        "probability": 4.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "غثيان"
+        ]
+      },
+      {
+        "name": "النوبات القلبية",
+        "probability": 4.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "غثيان"
+        ]
+      },
+      {
+        "name": "الحصبة",
+        "probability": 2.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "القيء المستمر",
+        "probability": 2.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "غثيان"
+        ]
+      },
+      {
+        "name": "تسمم غذائي",
+        "probability": 2.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 1,
+        "total_symptoms": 5,
+        "matched_symptoms": [
+          "غثيان"
+        ]
+      },
+      {
+        "name": "التهاب الجيوب الأنفية",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "التهاب الحلق",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 4,
+        "matched_symptoms": []
+      },
+      {
+        "name": "التهاب اللثة",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "الجدري",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      },
+      {
+        "name": "السكري (ارتفاع السكر الحاد)",
+        "probability": 1.0,
+        "recommendation": "راقب الحالة - احتمال منخفض 🟢",
+        "matched_symptoms_count": 0,
+        "total_symptoms": 5,
+        "matched_symptoms": []
+      }
+    ],
+    "diagnosis_summary": "نزلة برد"
+  }
+]
